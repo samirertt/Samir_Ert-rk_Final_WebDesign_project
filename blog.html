@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | Samir Ertürk</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header id="top-container">
+        <nav class="navbar navbar-expand-lg py-3">
+            <div class="container">
+                <a class="brand" href="index.html">Samir Ertürk</a>
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content-container">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="section-title mb-2">Blog</h1>
+                <p class="mb-0">
+                    Short notes about building real systems: constraints, trade-offs, and what broke along the way.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card card-clean h-100">
+                            <img src="images/blog1.png" class="img-fluid" alt="Blog post image 1">
+                            <div class="card-body">
+                                <div class="d-flex gap-2 mb-2">
+                                    <span class="badge badge-soft">Robotics</span>
+                                    <span class="badge badge-soft">Navigation</span>
+                                </div>
+                                <h2 class="h5">Why “semantic understanding” matters in navigation</h2>
+                                <p class="text-secondary mb-0">
+                                    Geometry avoids walls. Semantics avoids “wrong goals.” A robot that knows what it
+                                    sees behaves differently.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="card card-clean h-100">
+                            <img src="images/blog2.png" class="img-fluid" alt="Blog post image 2">
+                            <div class="card-body">
+                                <div class="d-flex gap-2 mb-2">
+                                    <span class="badge badge-soft">Performance</span>
+                                    <span class="badge badge-soft">Edge AI</span>
+                                </div>
+                                <h2 class="h5">Performance isn’t a vibe, it’s a number</h2>
+                                <p class="text-secondary mb-0">
+                                    FPS is nice, but latency + stability + memory are what decide whether a system
+                                    survives real use.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="soft p-4 rounded mt-5">
+                    <h3 class="h5 section-title mb-2">Newsletter (optional, static)</h3>
+                    <p class="text-secondary mb-3">No spam. Just occasional project updates.</p>
+                    <form class="row g-2">
+                        <div class="col-md-8">
+                            <input class="form-control" type="email" placeholder="Email address"
+                                aria-label="Email address">
+                        </div>
+                        <div class="col-md-4">
+                            <button class="btn btn-dark w-100" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <div>© 2026 Samir Ertürk</div>
+            <div><a href="projects.html">Projects</a> · <a href="contact.html">Contact</a></div>
+        </div>
+    </footer>
+</body>
+
+</html>

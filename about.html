@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Samir Ertürk</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header id="top-container">
+        <nav class="navbar navbar-expand-lg py-3">
+            <div class="container">
+                <a class="brand" href="index.html">Samir Ertürk</a>
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content-container">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="section-title mb-2">About</h1>
+                <p class="mb-0">
+                    I care about performance and correctness. I like systems that behave predictably under real
+                    constraints:
+                    limited compute, noisy sensors, and messy environments.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <img src="images/profile.jpeg" class="img-fluid rounded" alt="Portrait photo">
+                    </div>
+                    <div class="col-lg-7">
+                        <h2 class="h4 section-title">Core focus</h2>
+                        <p class="text-secondary mb-3">
+                            Real-time perception, deployment on embedded hardware, and robotics navigation stacks.
+                            I prefer measurable improvements: FPS, latency, memory footprint, accuracy under drift.
+                        </p>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="p-3 border rounded">
+                                    <div class="fw-semibold">Strength</div>
+                                    <div class="text-secondary">Optimization mindset</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="p-3 border rounded">
+                                    <div class="fw-semibold">Tooling</div>
+                                    <div class="text-secondary">Python, C/C++, Linux</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="soft py-5">
+            <div class="container">
+                <h2 class="section-title mb-3">Skills snapshot (table)</h2>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th style="width: 22%;">Area</th>
+                                <th style="width: 48%;">What I do</th>
+                                <th style="width: 30%;">Tools</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-semibold">Computer Vision</td>
+                                <td>Detection, tracking, dataset prep, evaluation under constraints</td>
+                                <td>YOLO, OpenCV, Jetson</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Robotics</td>
+                                <td>Navigation experiments, mapping workflow, sensor integration</td>
+                                <td>ROS2, Nav2, SLAM tools</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Systems</td>
+                                <td>Profiling, memory/IO tuning, deployment-friendly pipelines</td>
+                                <td>Linux, Docker basics</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <div>© 2026 Samir Ertürk</div>
+            <div><a href="contact.html">Contact</a> · <a href="projects.html">Projects</a></div>
+        </div>
+    </footer>
+</body>
+
+</html>
